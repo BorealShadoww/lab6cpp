@@ -1,0 +1,3 @@
+C:/programingstaf/labs/programmin3rd/labb6/build/CMakeFiles/lab_6.dir
+C:/programingstaf/labs/programmin3rd/labb6/build/CMakeFiles/edit_cache.dir
+C:/programingstaf/labs/programmin3rd/labb6/build/CMakeFiles/rebuild_cache.dir
